@@ -59,7 +59,7 @@ Phạm vi chính thức sẽ được nghiệm thu tại Phase 1.
 
 ## Current Phase
 
-Phase 0 - Project Initialization
+Phase 0 - Project Initialization - Completed
 
 ## Completed Tasks
 

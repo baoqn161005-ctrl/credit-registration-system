@@ -8,8 +8,8 @@
 - [x] P0.3 Initialize Git and GitHub
 - [x] P0.4 Create project structure
 - [x] P0.5 Setup MySQL with Docker Compose
-- [ ] P0.6 Initialize project documentation
-- [ ] P0.7 Initial commit
+- [x] P0.6 Initialize project documentation
+- [x] P0.7 Initial commit
 
 ## Phase 1 - Business Analysis
 

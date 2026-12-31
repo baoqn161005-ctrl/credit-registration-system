@@ -27,7 +27,7 @@ vào việc đảm bảo tính toàn vẹn dữ liệu, kiểm soát đăng ký
 
 ## Current Status
 
-Phase 0 - Project Initialization
+Phase 0 - Project Initialization - Completed
 
 Dự án đang trong giai đoạn khởi tạo môi trường.
 Các chức năng nghiệp vụ chưa được triển khai.
