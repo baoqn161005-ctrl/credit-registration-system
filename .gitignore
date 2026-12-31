@@ -1,0 +1,25 @@
+# Java
+*.class
+target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Frontend
+node_modules/
+dist/
+
+# Operating system
+.DS_Store
+Thumbs.db
